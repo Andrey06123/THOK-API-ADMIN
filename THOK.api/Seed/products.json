@@ -1,0 +1,245 @@
+[
+  {
+    "type": "keyboard",
+    "slug": "hammerhead",
+    "name": "Hammerhead",
+    "description": "Magnetic Switch Keyboard",
+    "subTitle": "Keyboard photos are from round 1 and may contain keycaps not included in this base kit.",
+    "price": 219.00,
+    "currency": "EUR",
+    "image": "/product1/img1.webp",
+    "images": [
+      "/product1/img1.webp",
+      "/product1/img2.avif",
+      "/product1/img3.avif",
+      "/product1/img4.avif",
+      "/product1/img5.avif"
+    ]
+  },
+  {
+    "type": "keyboard",
+    "slug": "blue-dragon",
+    "name": "Blue Dragon",
+    "description": "Low Profile Wireless",
+    "subTitle": "Keyboard photos are from round 1 and may contain keycaps not included in this base kit.",
+    "price": 114.00,
+    "currency": "EUR",
+    "image": "/product2/img1.avif",
+    "images": [
+      "/product2/img1.avif",
+      "/product2/img2.png",
+      "/product2/img3.jpg",
+      "/product2/img4.jpg",
+      "/product2/img5.jpg",
+      "/product2/img6.png"
+    ]
+  },
+  {
+    "type": "keyboard",
+    "slug": "rainy-75",
+    "name": "Rainy 75",
+    "description": "Custom Wireless Keyboard",
+    "subTitle": "Keyboard photos are from round 1 and may contain keycaps not included in this base kit.",
+    "price": 160.00,
+    "currency": "EUR",
+    "image": "/product3/img1.jpg",
+    "images": [
+      "/product3/img1.jpg",
+      "/product3/img2.jpg",
+      "/product3/img3.jpg",
+      "/product3/img4.jpeg",
+      "/product3/img5.jpeg"
+    ]
+  },
+  {
+    "type": "keyboard",
+    "slug": "mountain",
+    "name": "Mountain",
+    "description": "Custom Wireless Keyboard",
+    "subTitle": "Keyboard photos are from round 1 and may contain keycaps not included in this base kit.",
+    "price": 160.00,
+    "currency": "EUR",
+    "image": "/product4/img1.png",
+    "images": [
+      "/product4/img1.png",
+      "/product4/img2.png",
+      "/product4/img3.png"
+    ]
+  },
+  {
+    "type": "keycap",
+    "slug": "jukebox",
+    "name": "MTNU Jukebox Keycaps",
+    "description": "Relive the 50's with GMK MTNU Jukebox",
+    "subTitle": "Return back in time",
+    "price": 50.00,
+    "currency": "EUR",
+    "image": "/key-product1/img1.jpg",
+    "images": [
+      "/key-product1/img1.jpg",
+      "/key-product1/img2.jpg",
+      "/key-product1/img3.jpg",
+      "/key-product1/img4.jpg",
+      "/key-product1/img5.jpg"
+    ]
+  },
+  {
+    "type": "keycap",
+    "slug": "galaxy",
+    "name": "Galaxy PBT Keycaps",
+    "description": "Cosmic feeling",
+    "subTitle": "Return to the future",
+    "price": 65.00,
+    "currency": "EUR",
+    "image": "/key-product2/img1.avif",
+    "images": [
+      "/key-product2/img1.avif",
+      "/key-product2/img2.avif",
+      "/key-product2/img3.avif",
+      "/key-product2/img4.avif"
+    ]
+  },
+  {
+    "type": "keycap",
+    "slug": "strawberry",
+    "name": "Strawberry Bunny PBT Keycaps",
+    "description": "Strawberry lovers",
+    "subTitle": "",
+    "price": 45.00,
+    "currency": "EUR",
+    "image": "/key-product3/img1.avif",
+    "images": [
+      "/key-product3/img1.avif",
+      "/key-product3/img2.avif",
+      "/key-product3/img3.avif",
+      "/key-product3/img4.avif"
+    ]
+  },
+  {
+    "type": "keycap",
+    "slug": "sloth",
+    "name": "CYL Sloth R2 Keycaps",
+    "description": "Feeling slothy",
+    "subTitle": "",
+    "price": 45.00,
+    "currency": "EUR",
+    "image": "/key-product4/img1.webp",
+    "images": [
+      "/key-product4/img1.webp",
+      "/key-product4/img2.webp",
+      "/key-product4/img3.webp",
+      "/key-product4/img4.webp",
+      "/key-product4/img5.webp"
+    ]
+  },
+  {
+    "type": "switch",
+    "slug": "gateron-magnetic",
+    "name": "Gateron Double-Rail Magnetic Switch",
+    "description": "SKU: G208",
+    "subTitle": "",
+    "price": 35.00,
+    "currency": "EUR",
+    "image": "/caps-product1/img1.webp",
+    "images": [
+      "/caps-product1/img1.webp",
+      "/caps-product1/img2.webp"
+    ]
+  },
+  {
+    "type": "switch",
+    "slug": "kailh-box",
+    "name": "Kailh Box Switch",
+    "description": "SKU: Z56",
+    "subTitle": "",
+    "price": 18.99,
+    "currency": "EUR",
+    "image": "/caps-product2/img1.webp",
+    "images": [
+      "/caps-product2/img1.webp",
+      "/caps-product2/img2.webp"
+    ]
+  },
+  {
+    "type": "switch",
+    "slug": "deep-sea",
+    "name": "Kailh Deep Sea Silent Pro Box Switch",
+    "description": "SKU: G122",
+    "subTitle": "",
+    "price": 77.99,
+    "currency": "EUR",
+    "image": "/caps-product3/img1.webp",
+    "images": [
+      "/caps-product3/img1.webp",
+      "/caps-product3/img2.webp"
+    ]
+  },
+  {
+    "type": "switch",
+    "slug": "rosewood",
+    "name": "Rosewood Switch",
+    "description": "SKU: G152",
+    "subTitle": "",
+    "price": 49.99,
+    "currency": "EUR",
+    "image": "/caps-product4/img1.webp",
+    "images": [
+      "/caps-product4/img1.webp",
+      "/caps-product4/img2.webp"
+    ]
+  },
+  {
+    "type": "accessory",
+    "slug": "coiled-cable",
+    "name": "Coiled Aviator Cable 8K",
+    "description": "SKU: Cab-49",
+    "subTitle": "",
+    "price": 19.99,
+    "currency": "EUR",
+    "image": "/acc-product1/img1.webp",
+    "images": [
+      "/acc-product1/img1.webp",
+      "/acc-product1/img2.webp"
+    ]
+  },
+  {
+    "type": "accessory",
+    "slug": "spellbook-deskpad",
+    "name": "SPELLBOOK BEIGE DESKPAD",
+    "description": "Suede Material",
+    "subTitle": "",
+    "price": 19.99,
+    "currency": "EUR",
+    "image": "/acc-product2/img1.webp",
+    "images": [
+      "/acc-product2/img1.webp",
+      "/acc-product2/img2.webp"
+    ]
+  },
+  {
+    "type": "accessory",
+    "slug": "2048-deskpad",
+    "name": "EXTENDED 2048 DESKPAD",
+    "description": "Suede Material",
+    "subTitle": "",
+    "price": 19.99,
+    "currency": "EUR",
+    "image": "/acc-product3/img1.webp",
+    "images": [
+      "/acc-product3/img1.webp"
+    ]
+  },
+  {
+    "type": "accessory",
+    "slug": "ada-deskpad",
+    "name": "ADA DESKPAD",
+    "description": "Suede Material",
+    "subTitle": "",
+    "price": 30.00,
+    "currency": "EUR",
+    "image": "/acc-product4/img1.webp",
+    "images": [
+      "/acc-product4/img1.webp"
+    ]
+  }
+]
